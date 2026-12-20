@@ -7,10 +7,6 @@ preferWorkspacePackages: true
 allowBuilds:
   esbuild: false
 
-# pnpm's default 1-day gate is not strict, so it adds versions it lets through to a
-# minimumReleaseAgeExclude list; strict mode asks or fails instead
-minimumReleaseAgeStrict: true
-
 overrides:
   # obuild depends on rolldown-plugin-dts ^0.28, which detects TypeScript Go only for 7.0
   rolldown-plugin-dts: ^0.30.0
