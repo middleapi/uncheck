@@ -59,7 +59,7 @@
     "oxfmt": "^0.72.0",
     "oxlint": "^1.87.0",
     "sherif": "^1.13.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "oxfmt": "*",
